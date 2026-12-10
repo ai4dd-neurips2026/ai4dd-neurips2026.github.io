@@ -449,6 +449,21 @@ table {
 .talk-speaker { display: block; color: var(--ink); font-weight: 600; }
 .talk-title { display: block; font-style: italic; }
 
+.talk-abstract { margin-top: 0.4rem; }
+
+.talk-abstract summary {
+  cursor: pointer;
+  width: fit-content;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.talk-abstract p {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 0.9rem;
+}
+
 
 /* Callout */
 .callout {
