@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI4DD — AI for Drug Discovery: Bridging the Translation Gap (NeurIPS 2026)</title>
 <meta name="description" content="AI4DD is a NeurIPS 2026 workshop on robust, trustworthy, and translatable AI for real-world drug discovery.">
-<link rel="stylesheet" href="styles.css?v=20261204">
+<link rel="stylesheet" href="styles.css?v=20261210">
 </head>
 <body>
 
@@ -161,16 +161,27 @@
             <tr><td>9:10&ndash;9:40</td><td>Invited talk</td><td>
               <span class="talk-speaker">Le Song</span>
               <span class="talk-title">AIDO Cell: A World Model for the Virtual Cell</span>
+              <details class="talk-abstract"><summary>Abstract</summary>
+                <p>We introduce AIDO Cell, a cell biology simulator from GenBio AI built on a world model that maintains a coherent cell state across the full course of an in silico experiment. Users can apply unlimited sequences of perturbations, including genetic knockouts, knockdowns, overexpressions, and pharmacological treatments, to a single persistent cell instance and decode any resulting state into multiscale, multimodal readouts. These readouts span gene regulation, epigenomics, RNA isoform expression, protein structure, interaction, abundance, and localization, and cell morphology, combinations that would be difficult or impossible to measure simultaneously in a physical experiment. The same stateful representation supports branching trajectories and in-context molecular design, where AIDO Cell proposes molecules that induce a specified change in cell state. AIDO Cell is adaptive by design, allowing users to refine existing virtual cells or build new ones from their own data. We close by positioning the virtual cell as a composable unit toward a complete digital organism.</p>
+              </details>
             </td></tr>
             <tr><td>9:40&ndash;10:10</td><td>Invited talk</td><td>
               <span class="talk-speaker">Matt Onsum</span>
               <span class="talk-title">Artificial Intelligence, Real Biology: Signs of Life in Computational Drug Discovery</span>
+              <details class="talk-abstract"><summary>Abstract</summary>
+                <p>Over the past decade, AI in drug discovery has drawn enormous attention and investment. How is it actually doing? In this talk I will survey where computational methods now sit across the discovery pipeline, their track record, and where they are having an impact. I will then highlight three areas where AI is accelerating drug discovery at Calico. In target identification, we train self-supervised models on human imaging and omics data to identify potential drivers of aging and aging-related disease. In molecule design, our all-atom generative platform produces highly specific peptide inhibitors against difficult targets. And in experimental design, AI reasoning systems are changing which experiments we choose to run. It is early, but there are signs of life in AI for drug discovery.</p>
+              </details>
             </td></tr>
             <tr><td>10:10&ndash;10:30</td><td>Invited talk</td><td>
               <span class="talk-speaker">Xixian Chen</span>
               <span class="talk-title">AI Meets Protein Engineering: Challenges and Opportunities from a Wet-lab Perspective</span>
+              <details class="talk-abstract"><summary>Abstract</summary>
+                <p>Natural products represent a rich source of therapeutic molecules for drug discovery. However, once a target compound has been identified, its structural complexity and multiple stereocenters make biocatalytic synthesis the preferred manufacturing strategy. The development of efficient biocatalysts, however, frequently requires extensive enzyme engineering to achieve desirable activity and selectivity. While conventional enzyme-engineering approaches typically accumulate beneficial mutations sequentially, substantial performance gains often arise from combining multiple mutations. This process is complicated by epistatic interactions, which can limit the predictability and effectiveness of combinatorial mutagenesis.</p>
+                <p>Machine learning offers a promising route to accelerate enzyme optimization, yet its application in scientific discovery remains constrained by sparse, heterogeneous, and biased experimental datasets. In particular, unsuccessful variants are often underreported or only partially characterized, resulting in the loss of potentially valuable information.</p>
+                <p>Here, we present EE-Rank, a knowledge-guided learning-to-rank framework that transforms domain knowledge and partially observed negative evidence into a trainable learning signal. By incorporating domain-informed negative variants and learning from pairwise rankings rather than absolute activity measurements, EE-Rank enables robust optimization under sparse and biased supervision. Applied to a challenging enzyme-engineering dataset comprising 614 variants, EE-Rank achieved a ranking accuracy of 0.72 and successfully recovered 60% of experimentally validated top-performing variants within its top-10 predictions, outperforming conventional machine-learning approaches. Experimental validation further identified enzyme variants exhibiting &gt;4-fold improvements in activity. Our results demonstrate that informative negative evidence can serve as an effective source of supervision for data-efficient scientific optimization.</p>
+              </details>
             </td></tr>
-            <tr><td>10:30&ndash;10:50</td><td>Invited talk</td><td>
+            <tr><td>10:30&ndash;10:50</td><td>Guest talk</td><td>
               <span class="talk-speaker">Will Hua</span>
               <span class="talk-title">Autonomous Drug Discovery as an Environment for Intelligence</span>
             </td></tr>
@@ -179,9 +190,18 @@
             <tr><td>13:10&ndash;13:40</td><td>Invited talk</td><td>
               <span class="talk-speaker">Pat Walters</span>
               <span class="talk-title">OpenADMET &ndash; Raising the bar on ADMET prediction with open science</span>
+              <details class="talk-abstract"><summary>Abstract</summary>
+                <p>Drug discovery programs routinely stall at the &ldquo;Avoid-ome,&rdquo; the complex array of off-target interactions and ADMET liabilities that conventional heuristic screens fail to resolve. To address this bottleneck, OpenADMET establishes an integrated framework that combines high-throughput experimentation, structural biology, and machine learning. Rather than relying on retrospective evaluations of biased datasets, the initiative prospectively generates standardized, high-quality experimental data to anchor community-wide blind benchmarks. These challenges evaluate machine learning models against authentic multiparameter optimization and medicinal chemistry tasks in real time. By uniting academic and industrial researchers through open data, transparent benchmarks, and scientific forums, OpenADMET provides an open-science foundation for rigorously assessing predictive tools, derisking therapeutic pipelines, and establishing reproducible standards across the field.</p>
+              </details>
             </td></tr>
             <tr><td>13:40&ndash;14:10</td><td>Invited talk</td><td>Patrick Schwab</td></tr>
-            <tr><td>14:10&ndash;14:40</td><td>Invited talk</td><td>Cheng He</td></tr>
+            <tr><td>14:10&ndash;14:40</td><td>Invited talk</td><td>
+              <span class="talk-speaker">Cheng He</span>
+              <span class="talk-title">Liquid Biopsy Biomarkers &amp; Drug Development &ndash; Experiences, Regulatory Framework and Challenges for AI-Enabled Liquid Biopsy</span>
+              <details class="talk-abstract"><summary>Abstract</summary>
+                <p>Biomarkers play a growing role in drug development, and blood-based tests make it possible to follow patients throughout a trial. Many AI diagnostic models, however, perform well in development and then fall short in real-world use. Drawing on experience developing blood-based cancer tests at MiRXES, this talk looks at why that happens and what helps. It presents a diagnostic test as a controlled process, where the sample, the measurement and the model all need to be managed together. It also touches on modelling approaches of different complexity, what regulators expect of AI-enabled diagnostics, and the open problems where collaboration with the machine-learning community would help.</p>
+              </details>
+            </td></tr>
             <tr><td>14:40&ndash;15:50</td><td>Poster session 2 + coffee break<br><span class="row-note">Submission no. &gt; 110</span></td><td>Poster presentations and discussion</td></tr>
             <tr><td>15:50&ndash;16:50</td><td>Panel discussion</td><td>Matthew Jacobson, Le Song, Pat Walters, Lipeng Lai, Sunny Kang<br><span class="row-note">Moderator: Chuan-Sheng Foo</span><br><a class="row-note" href="#questions">Submit a question for the panel</a></td></tr>
             <tr><td>16:50&ndash;17:00</td><td>Awards and closing remarks</td><td>Best paper award and workshop wrap-up</td></tr>
@@ -204,7 +224,7 @@
 
   <section id="speakers" class="section section-alt">
     <div class="container">
-      <h2>Invited Speakers</h2>
+      <h2>Speakers</h2>
       <div class="people-grid">
 
         <div class="person-card">
